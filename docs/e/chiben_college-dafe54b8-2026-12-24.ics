@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nara-school-events//JP
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中学受験イベント
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:chiben_college-dafe54b8-2026-12-24@nara-school-events
+DTSTAMP:20261206T000000Z
+DTSTART:20261224T100000
+DTEND:20261224T113000
+SUMMARY:【智辯奈良カレッジ】冬のプライベート見学会
+LOCATION:智辯学園奈良カレッジ
+DESCRIPTION:種別: 見学会\n学校/主催: 智辯学園奈良カレッ
+ ジ中学部\n日時: 令和８年１２月２４日（木） 10:00〜11
+ :30\n場所: 智辯学園奈良カレッジ\n予約: 小学生・中学
+ 生それぞれ５組限定\nメモ: 午前の部（１０：００～
+ １１：３０）・午後の部（１３：００～１４：３０）
+ 。スクールバスの配車なし\n詳細: https://www.chiben.ac.jp/n
+ aracollege/futures/orientation/
+URL:https://www.chiben.ac.jp/naracollege/futures/orientation/
+END:VEVENT
+END:VCALENDAR
