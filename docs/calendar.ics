@@ -6,35 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:中学受験イベント
 X-WR-TIMEZONE:Asia/Tokyo
 BEGIN:VEVENT
-UID:nara_ikuei-f33c357d-2026-12-13@nara-school-events
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:【奈良育英】第3回入試説明会
-LOCATION:奈良県コンベンションセンター
-DESCRIPTION:種別: 入試説明会\n学校/主催: 奈良育英中学校
- \n日時: 12月13日(日)\n場所: 奈良県コンベンションセン
- ター\n予約: 受付はこちら\nメモ: 高等学校【中学生対
- 象】\n詳細: https://www.ikuei.ed.jp/ikuei-jh/admission/ex-informatio
- n/
-URL:https://www.ikuei.ed.jp/ikuei-jh/admission/ex-information/
-END:VEVENT
-BEGIN:VEVENT
-UID:ikuei_nishi-8f8c3b92-2026-12-13@nara-school-events
-DTSTAMP:20261004T000000Z
-DTSTART:20261213T093000
-DTEND:20261213T120000
-SUMMARY:【育英西】中学入試説明会
-LOCATION:育英西中学校・高等学校
-DESCRIPTION:種別: 入試説明会\n学校/主催: 育英西中学校\n
- 日時: 2026年12月13日（日） 09:30〜12:00\n場所: 育英西中
- 学校・高等学校\n予約: 定員各回200名\nメモ: 4年生・5
- 年生・6年生、保護者対象。第3回。食堂メニューを体
- 験できる。\n詳細: https://www.ikuei.ed.jp/ikunishi/admission/ex-j
- h/
-URL:https://www.ikuei.ed.jp/ikunishi/admission/ex-jh/
-END:VEVENT
-BEGIN:VEVENT
 UID:nwu-dc204252-2026-12-18@nara-school-events
 DTSTAMP:20261120T000000Z
 DTSTART;VALUE=DATE:20261218
